@@ -1,0 +1,24 @@
+{{/* Interior-page hero.
+     With .Params.cover set it becomes a full-screen cover with a scroll arrow;
+     otherwise it falls back to the compact grey band. */}}
+{{- $cover := "" -}}
+{{- with .Params.cover -}}
+  {{- with resources.Get . -}}{{- $cover = .RelPermalink -}}{{- end -}}
+{{- end -}}
+
+{{- if $cover -}}
+<section class="leem-page-hero leem-cover"
+         style="background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('{{ $cover }}') center/cover no-repeat; background-color: #000;">
+  <div class="container-xl">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="leem-page-hero-lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+{{- else -}}
+<section class="leem-page-hero">
+  <div class="container-xl">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="leem-page-hero-lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+{{- end -}}

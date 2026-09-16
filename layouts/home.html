@@ -1,0 +1,101 @@
+{{ define "main" }}
+  {{ $hero := resources.Get (.Params.cover | default "images/icmab-building.webp") }}
+  <section class="leem-hero"
+           style="background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.45)), url('{{ $hero.RelPermalink }}') center/cover no-repeat; background-color: #000;">
+    <div class="container">
+      <p class="leem-hero-eyebrow">ICMAB-CSIC</p>
+      <h1 class="leem-hero-title">{{ .Site.Params.fullTitle }}</h1>
+      <p class="leem-hero-subtitle">{{ .Params.lead | default .Site.Params.description }}</p>
+      <div class="leem-hero-actions d-flex flex-wrap justify-content-center gap-3">
+        <a class="leem-btn leem-btn-light" href="{{ "/research/" | relURL }}">Our research</a>
+        <a class="leem-btn leem-btn-outline-light" href="{{ "/members/" | relURL }}">Meet the group</a>
+      </div>
+    </div>
+    <a class="leem-scroll-down" href="#page-content" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+        <path fill="currentColor" d="M7.41 7.84L12 12.42l4.59-4.58L18 9.25l-6 6-6-6z" />
+      </svg>
+    </a>
+  </section>
+
+  <section id="page-content" class="py-5">
+    <div class="container-xl">
+      <p class="leem-intro-eyebrow text-center">Welcome</p>
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="leem-prose leem-intro-lead text-center">{{ .Content }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{/* Three solid tiles, the template's "key dates" cards repurposed as entry points */}}
+  <section class="pb-5">
+    <div class="container-xl">
+      <div class="row g-0">
+        {{ range .Params.tiles }}
+        <div class="col-md-4">
+          <a class="leem-tile" href="{{ .url | relURL }}">
+            <span class="leem-tile-icon" aria-hidden="true">{{ partial "icon.html" .icon }}</span>
+            <h2 class="leem-tile-title">{{ .title }}</h2>
+            <p class="leem-tile-text">{{ .text }}</p>
+          </a>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  {{/* Featured research lines, alternating image/text rows */}}
+  {{ $research := where .Site.RegularPages "Section" "research" }}
+  {{ $featured := where $research "Params.featured" true }}
+  {{ with $featured }}
+  <section class="py-5 leem-surface">
+    <div class="container-xl">
+      <h2 class="leem-section-title">Research lines</h2>
+      <p class="leem-section-lead">We develop electronic-structure methods and apply them across materials physics and chemistry.</p>
+
+      {{ range $i, $p := . }}
+      <article class="leem-feature{{ if modBool $i 2 }} leem-feature--invert{{ end }}">
+        {{ with $p.Params.image }}
+        {{ with resources.Get . }}
+        <div class="leem-feature-media">
+          {{ $img := .Fill "600x420 Center" }}
+          <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $p.Params.imageAlt | default $p.Title }}" loading="lazy">
+        </div>
+        {{ end }}
+        {{ end }}
+        <div class="leem-feature-body">
+          <p class="leem-feature-eyebrow">Research line</p>
+          <h3 class="leem-feature-title">{{ $p.Title }}</h3>
+          <p>{{ $p.Params.summary }}</p>
+          <a class="leem-btn {{ if modBool $i 2 }}leem-btn-light{{ else }}leem-btn-secondary{{ end }} mt-2" href="{{ $p.RelPermalink }}">Read more</a>
+        </div>
+      </article>
+      {{ end }}
+
+      <div class="text-center mt-4">
+        <a class="leem-btn leem-btn-primary" href="{{ "/research/" | relURL }}">All research lines</a>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* Group leads */}}
+  {{ $leads := where (where .Site.RegularPages "Section" "members") "Params.group" "Permanent staff" }}
+  {{ with $leads }}
+  <section class="py-5">
+    <div class="container-xl">
+      <h2 class="leem-section-title">The group</h2>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4">
+        {{ range (sort . "Weight") }}
+        <div class="col">{{ partial "member-card.html" . }}</div>
+        {{ end }}
+      </div>
+      <div class="text-center mt-5">
+        <a class="leem-btn leem-btn-secondary" href="{{ "/members/" | relURL }}">Everyone in the group</a>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+{{ end }}

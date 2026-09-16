@@ -1,0 +1,56 @@
+{{ define "main" }}
+  {{ partial "page-hero.html" . }}
+
+  <section id="page-content" class="py-5">
+    <div class="container-xl">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <div class="leem-prose">
+            <h2 class="leem-heading-divider">Get in touch</h2>
+            {{ .Content }}
+            <p>
+              For research collaborations, write directly to the group member whose work is closest
+              to yours — you will find email addresses on each profile in the
+              <a href="{{ "/members/" | relURL }}">Members</a> section.
+            </p>
+            <p>
+              If you are looking for a PhD or postdoctoral position, please read
+              <a href="{{ "/jobs/" | relURL }}">Join us</a> first.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="leem-contact-panel h-100">
+            <p class="leem-contact-label">Postal address</p>
+            <address class="leem-contact-address">
+              {{ .Site.Params.fullTitle }} (LEEM)<br>
+              {{ .Site.Params.institution }}<br>
+              {{ .Site.Params.address }}
+            </address>
+
+            <p class="leem-contact-label">Telephone</p>
+            <p class="leem-contact-address">
+              Tel. {{ .Site.Params.phone }}<br>
+              {{ with .Site.Params.fax }}Fax {{ . }}{{ end }}
+            </p>
+
+            <p class="leem-contact-label">Institute enquiries</p>
+            <p class="mb-0">
+              <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="leem-map-section">
+    <iframe class="leem-map" loading="lazy" title="Map showing ICMAB-CSIC on the UAB campus"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=2.0996%2C41.4946%2C2.1196%2C41.5066&amp;layer=mapnik&amp;marker=41.5006%2C2.1096"></iframe>
+    <p class="leem-map-caption">
+      ICMAB-CSIC sits on the UAB campus in Bellaterra, about 25&nbsp;km from central Barcelona.
+      <a href="https://www.openstreetmap.org/?mlat=41.5006&amp;mlon=2.1096#map=16/41.5006/2.1096" rel="noopener">View a larger map</a>.
+    </p>
+  </section>
+{{ end }}

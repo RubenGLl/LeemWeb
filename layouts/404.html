@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="leem-page-hero">
+  <div class="container-xl">
+    <h1>Page not found</h1>
+    <p class="leem-page-hero-lead">The page you asked for does not exist, or has moved.</p>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container-xl text-center">
+    <a class="leem-btn leem-btn-primary" href="{{ .Site.Home.RelPermalink }}">Back to the home page</a>
+  </div>
+</section>
+{{ end }}

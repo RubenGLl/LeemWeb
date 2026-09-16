@@ -1,0 +1,8 @@
+{{ $prev := .PrevInSection }}
+{{ $next := .NextInSection }}
+{{ if or $prev $next }}
+<nav class="d-flex flex-wrap justify-content-between gap-3 mt-5 pt-4" style="border-top: 1px solid var(--line);" aria-label="Section navigation">
+  <div>{{ with $prev }}<a class="leem-chip" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}</div>
+  <div>{{ with $next }}<a class="leem-chip" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}</div>
+</nav>
+{{ end }}

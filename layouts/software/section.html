@@ -1,0 +1,23 @@
+{{ define "main" }}
+  {{ partial "page-hero.html" . }}
+
+  <section id="page-content" class="py-5">
+    <div class="container-xl">
+      {{ with .Content }}
+      <div class="row justify-content-center"><div class="col-lg-9"><div class="leem-prose mb-5">{{ . }}</div></div></div>
+      {{ end }}
+
+      <div class="row g-4">
+        {{ range .Pages.ByWeight }}
+        <div class="col-md-6">
+          <a class="leem-portal-card h-100" href="{{ .RelPermalink }}">
+            <p class="leem-portal-name">{{ .Title }}</p>
+            {{ with .Params.tagline }}<p class="leem-portal-service">{{ . }}</p>{{ end }}
+            {{ with .Params.summary }}<p class="mb-0 mt-2">{{ . }}</p>{{ end }}
+          </a>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+{{ end }}

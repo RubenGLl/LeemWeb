@@ -1,0 +1,82 @@
+# Selected publications shown on /publications/.
+# Complete and current lists live on each author's Google Scholar / ResearcherID
+# profile, linked from the same page.
+- title: "Mechanical softness of ferroelectric 180° domain walls"
+  authors: "C. Stefani, L. Ponet, K. Shapovalov, P. Chen, E. Langenberg, D. G. Schlom, S. Artyukhin, <span class=\"leem-self\">M. Stengel</span>, N. Domingo, G. Catalan"
+  journal: "Physical Review X"
+  volume: "10"
+  pages: "041001"
+  year: 2020
+  doi: "10.1103/PhysRevX.10.041001"
+
+- title: "Using high multipolar orders to reconstruct the sound velocity in piezoelectrics from lattice dynamics"
+  authors: "<span class=\"leem-self\">M. Royo</span>, K. R. Hahn, <span class=\"leem-self\">M. Stengel</span>"
+  journal: "Physical Review Letters"
+  volume: "125"
+  pages: "217602"
+  year: 2020
+  doi: "10.1103/PhysRevLett.125.217602"
+
+- title: "Phonon-limited electron mobility in Si, GaAs, and GaP with exact treatment of dynamical quadrupoles"
+  authors: "G. Brunin, H. P. C. Miranda, M. Giantomassi, <span class=\"leem-self\">M. Royo</span>, <span class=\"leem-self\">M. Stengel</span>, M. J. Verstraete, X. Gonze, G.-M. Rignanese, G. Hautier"
+  journal: "Physical Review B"
+  volume: "102"
+  pages: "094308"
+  year: 2020
+  doi: "10.1103/PhysRevB.102.094308"
+
+- title: "Improvements on non-equilibrium and transport Green function techniques: the next-generation TranSiesta"
+  authors: "N. Papior, N. Lorente, T. Frederiksen, <span class=\"leem-self\">A. García</span>, M. Brandbyge"
+  journal: "Computer Physics Communications"
+  volume: "212"
+  pages: "8–24"
+  year: 2017
+  doi: "10.1016/j.cpc.2016.09.022"
+
+- title: "Quasiparticle spectra of 2H-NbSe₂: two-band superconductivity and the role of tunneling selectivity"
+  authors: "Y. Noat, J. A. Silva-Guillén, T. Cren, V. Cherkez, C. Brun, S. Pons, F. Debontridder, D. Roditchev, W. Sacks, L. Cario, P. Ordejón, <span class=\"leem-self\">A. García</span>, <span class=\"leem-self\">E. Canadell</span>"
+  journal: "Physical Review B"
+  volume: "92"
+  pages: "134510"
+  year: 2015
+  doi: "10.1103/PhysRevB.92.134510"
+
+- title: "SIESTA-PEXSI: massively parallel method for efficient and accurate ab initio materials simulation without matrix diagonalization"
+  authors: "L. Lin, <span class=\"leem-self\">A. García</span>, G. Huhs, C. Yang"
+  journal: "Journal of Physics: Condensed Matter"
+  volume: "26"
+  pages: "305503"
+  year: 2014
+  doi: "10.1088/0953-8984/26/30/305503"
+
+- title: "An efficient implementation of a QM-MM method in SIESTA"
+  authors: "C. F. Sanz-Navarro, R. Grima, <span class=\"leem-self\">A. García</span>, E. A. Bea, A. Soba, J. M. Cela, P. Ordejón"
+  journal: "Theoretical Chemistry Accounts"
+  volume: "128"
+  pages: "825–833"
+  year: 2011
+  doi: "10.1007/s00214-010-0816-5"
+
+- title: "An efficient computational method for use in structural studies of crystals with substitutional disorder"
+  authors: "R. Poloni, <span class=\"leem-self\">J. Íñiguez</span>, <span class=\"leem-self\">A. García</span>, <span class=\"leem-self\">E. Canadell</span>"
+  journal: "Journal of Physics: Condensed Matter"
+  volume: "22"
+  pages: "415401"
+  year: 2010
+  doi: "10.1088/0953-8984/22/41/415401"
+
+- title: "Origin of the dielectric dead layer in nanoscale capacitors"
+  authors: "<span class=\"leem-self\">M. Stengel</span>, N. A. Spaldin"
+  journal: "Nature"
+  volume: "443"
+  pages: "679–682"
+  year: 2006
+  doi: "10.1038/nature05148"
+
+- title: "Accurate polarization within a unified Wannier function formalism"
+  authors: "<span class=\"leem-self\">M. Stengel</span>, N. A. Spaldin"
+  journal: "Physical Review B"
+  volume: "73"
+  pages: "075121"
+  year: 2006
+  doi: "10.1103/PhysRevB.73.075121"

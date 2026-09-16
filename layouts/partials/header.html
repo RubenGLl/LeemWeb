@@ -1,0 +1,32 @@
+<header class="leem-header site-header">
+  <nav class="navbar navbar-expand-lg leem-navbar py-2">
+    <div class="container-xl">
+      <a class="navbar-brand leem-brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Params.fullTitle }} — home">
+        <span class="leem-brand-mark">{{ .Site.Params.shortTitle }}</span>
+        <span class="leem-brand-text">{{ .Site.Params.fullTitle }}</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#leemMainNav"
+              aria-controls="leemMainNav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="leemMainNav">
+        <ul class="navbar-nav leem-main-nav mb-2 mb-lg-0 ms-auto">
+          {{ $page := . }}
+          {{ range .Site.Menus.main }}
+          <li class="nav-item">
+            <a class="nav-link{{ if or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }} active{{ end }}"
+               href="{{ .URL | relURL }}"
+               {{ if or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }}aria-current="page"{{ end }}>{{ .Name }}</a>
+          </li>
+          {{ end }}
+        </ul>
+
+        {{ with .Site.Params.cta }}
+        <a class="leem-btn leem-btn-primary leem-nav-cta ms-lg-3" href="{{ .url | relURL }}">{{ .name }}</a>
+        {{ end }}
+      </div>
+    </div>
+  </nav>
+</header>

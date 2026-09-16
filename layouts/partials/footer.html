@@ -1,0 +1,50 @@
+<footer class="leem-footer site-footer">
+  <div class="container-xl py-5">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <p class="leem-footer-title">{{ .Site.Params.shortTitle }}</p>
+        <p class="mb-2">{{ .Site.Params.fullTitle }}</p>
+        <address class="mb-0" style="font-style: normal;">
+          {{ .Site.Params.institution }}<br>
+          {{ .Site.Params.address }}<br>
+          <span class="d-inline-block mt-2">Tel. {{ .Site.Params.phone }}</span>
+        </address>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <p class="leem-footer-title">Site</p>
+        <ul class="leem-footer-nav">
+          {{ range .Site.Menus.main }}
+          <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+          {{ end }}
+          {{ with .Site.Params.cta }}<li><a href="{{ .url | relURL }}">{{ .name }}</a></li>{{ end }}
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-4">
+        <p class="leem-footer-title">Elsewhere</p>
+        <ul class="leem-footer-nav">
+          <li><a href="https://icmab.es/" rel="noopener">ICMAB-CSIC</a></li>
+          <li><a href="https://www.csic.es/" rel="noopener">CSIC</a></li>
+          <li><a href="https://siesta-project.org/" rel="noopener">SIESTA project</a></li>
+          <li><a href="https://icn2.cat/en/theory-and-simulation-group" rel="noopener">Theory and Simulation Group, ICN2</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row g-4 align-items-center justify-content-center text-center mt-4 pt-4" style="border-top: 1px solid rgba(255,255,255,.2);">
+      <div class="col-6 col-md-3">
+        <img src="{{ (resources.Get "images/logos/icmab-bw.svg").RelPermalink }}" alt="ICMAB-CSIC" class="leem-footer-logo mx-auto" loading="lazy">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="{{ (resources.Get "images/logos/uab-bw.svg").RelPermalink }}" alt="Universitat Autònoma de Barcelona" class="leem-footer-logo mx-auto" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <div class="leem-footer-bottom">
+    <div class="container-xl py-3 text-center">
+      © {{ now.Year }} {{ .Site.Params.fullTitle }} · {{ .Site.Params.institution }}
+    </div>
+  </div>
+</footer>

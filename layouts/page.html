@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{ partial "page-hero.html" . }}
+
+  <section id="page-content" class="py-5">
+    <div class="container-xl">
+      <div class="row justify-content-center g-5">
+        {{ if .Params.toc }}
+        <div class="col-lg-3 order-lg-2">
+          <div class="leem-toc">
+            <p class="leem-toc-title">On this page</p>
+            {{ .TableOfContents }}
+          </div>
+        </div>
+        <div class="col-lg-8 order-lg-1">
+        {{ else }}
+        <div class="col-lg-9">
+        {{ end }}
+          <div class="leem-prose">{{ .Content }}</div>
+          {{ partial "page-nav.html" . }}
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

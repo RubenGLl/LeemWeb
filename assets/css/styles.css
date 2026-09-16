@@ -1,0 +1,872 @@
+/* ==========================================================================
+   LEEM — Laboratory of Electronic Structure of Materials, ICMAB-CSIC
+   Design system ported from the JPhD2026 template (Bootstrap 5.3 + Manrope).
+   ========================================================================== */
+
+:root {
+  --primary: #00417F;
+  --primary-dark: #00305f;
+  --primary-light: #1263ad;
+  --accent: #eaf2fb;
+  --ink: #000000;
+  --bg: #ffffff;
+  --surface: #f8f8f8;
+  --surface-alt: #f0f4f8;
+  --text: #16181a;
+  --muted: #666666;
+  --line: #e9ecef;
+  --font-main: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --radius: 8px;
+  --shadow: 0 10px 30px rgba(28, 34, 39, 0.08);
+  --header-h: 81px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+
+/* --------------------------------------------------------------- Header -- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.leem-header .container-xl,
+.leem-footer .container-xl { padding-inline: 1.5rem; }
+
+.leem-navbar { background: #fff; }
+
+.leem-brand {
+  padding: 0;
+  margin-right: 1.5rem;
+  text-decoration: none;
+  line-height: 1.15;
+}
+
+.leem-brand:hover { text-decoration: none; }
+
+.leem-brand-mark {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+}
+
+.leem-brand-text {
+  display: block;
+  max-width: 30ch;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.leem-main-nav { gap: 0.25rem; }
+
+.leem-main-nav .nav-link {
+  color: #000;
+  font-weight: 500;
+  font-size: 1.05rem;
+  padding: 0.5rem 0.85rem;
+}
+
+.leem-main-nav .nav-link:hover,
+.leem-main-nav .nav-link:focus,
+.leem-main-nav .nav-link.active { color: var(--primary); }
+
+.navbar-toggler { border-color: rgba(0, 0, 0, 0.15); }
+.navbar-toggler:focus { box-shadow: 0 0 0 .25rem rgba(0, 65, 127, 0.25); }
+
+/* ---------------------------------------------------------------- Heroes -- */
+
+.leem-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h));
+  padding: 4rem 0;
+  color: #fff;
+  text-align: center;
+}
+
+.leem-hero-eyebrow {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.leem-hero-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 22ch;
+  margin-inline: auto;
+}
+
+.leem-hero-subtitle {
+  margin: 1rem auto 0;
+  max-width: 60ch;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.leem-hero-actions { margin-top: 2rem; }
+
+/* Compact hero for interior pages */
+.leem-page-hero {
+  padding: 3rem 0 2.5rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.leem-page-hero h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+}
+
+.leem-page-hero .leem-page-hero-lead {
+  margin: 0.75rem 0 0;
+  max-width: 70ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* Cover variant, used when a page supplies a cover image.
+   A banner rather than a full screen: interior pages should show content
+   above the fold, unlike the home page. */
+.leem-page-hero.leem-cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: min(52vh, 440px);
+  padding: 4rem 0;
+  background: linear-gradient(165deg, #00325f 0%, var(--primary) 55%, var(--primary-light) 100%);
+  color: #fff;
+  text-align: center;
+  border-bottom: 0;
+}
+
+.leem-page-hero.leem-cover h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
+.leem-page-hero.leem-cover .leem-page-hero-lead { color: rgba(255, 255, 255, 0.85); margin-inline: auto; }
+
+.leem-scroll-down {
+  position: absolute;
+  bottom: 1.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--primary);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  animation: leem-arrow-bounce 2.2s ease-in-out infinite;
+}
+
+.leem-scroll-down:hover,
+.leem-scroll-down:focus-visible { background: var(--accent); color: var(--primary); }
+
+@keyframes leem-arrow-bounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50%      { transform: translate(-50%, 9px); }
+}
+
+/* Land scrolled sections just below the sticky header */
+main > section[id] { scroll-margin-top: var(--header-h); }
+
+/* --------------------------------------------------------------- Buttons -- */
+
+.leem-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.leem-btn:hover { transform: translateY(-1px); text-decoration: none; }
+
+.leem-btn-primary { background: var(--primary); color: #fff; }
+.leem-btn-primary:hover { background: var(--primary-dark); color: #fff; }
+
+.leem-btn-secondary {
+  background: transparent;
+  color: var(--primary);
+  box-shadow: inset 0 0 0 2px var(--primary);
+}
+
+.leem-btn-secondary:hover { background: var(--primary); color: #fff; }
+
+/* On dark backgrounds */
+.leem-btn-light { background: #fff; color: var(--primary); }
+.leem-btn-light:hover { background: var(--accent); color: var(--primary); }
+
+.leem-btn-outline-light {
+  background: transparent;
+  color: #fff;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.8);
+}
+
+.leem-btn-outline-light:hover { background: #fff; color: var(--primary); }
+
+.leem-nav-cta {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* -------------------------------------------------------------- Sections -- */
+
+.leem-section-title {
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.leem-section-lead {
+  text-align: center;
+  max-width: 68ch;
+  margin: -1rem auto 2.5rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.leem-title-divider {
+  width: 3rem;
+  height: 2px;
+  margin: 0 auto;
+  border: 0;
+  background: var(--primary);
+  opacity: 1;
+}
+
+.leem-heading-divider {
+  display: inline-block;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.leem-intro-eyebrow {
+  color: var(--primary);
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.leem-intro-lead {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.leem-intro-body {
+  position: relative;
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--primary);
+  font-size: 1rem;
+}
+
+.leem-surface { background: var(--surface); border-block: 1px solid var(--line); }
+
+.leem-placeholder { color: var(--muted); font-size: 1.05rem; }
+
+/* ----------------------------------------------------------------- Tiles -- */
+/* Solid blue quick-link tiles (the template's "key dates" cards). */
+
+.leem-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100%;
+  padding: 2.5rem 1.5rem;
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.leem-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 65, 127, 0.35);
+  color: #fff;
+  text-decoration: none;
+}
+
+.leem-tile-icon { margin-bottom: 1rem; opacity: 0.95; }
+
+.leem-tile-title { margin: 0; font-size: 1.35rem; font-weight: 700; }
+
+.leem-tile-text {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* -------------------------------------------------------- Feature blocks -- */
+/* Alternating image/text rows (the template's speaker cards). */
+
+.leem-feature {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: var(--radius);
+  background: var(--surface-alt);
+  color: var(--ink);
+}
+
+.leem-feature--invert {
+  flex-direction: row-reverse;
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Inline links invert to white; buttons keep their own colours. */
+.leem-feature--invert a:not(.leem-btn) { color: #fff; }
+
+.leem-feature-media { flex: 0 0 300px; }
+
+.leem-feature-media img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  display: block;
+}
+
+.leem-feature-body { flex: 1 1 auto; }
+.leem-feature-body p { color: inherit; }
+.leem-feature-body p:last-child { margin-bottom: 0; }
+
+.leem-feature-title { margin: 0 0 1rem; color: inherit; font-size: 1.4rem; font-weight: 700; }
+
+.leem-feature-eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.leem-feature-caption {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.leem-feature--invert .leem-feature-caption { color: rgba(255, 255, 255, 0.75); }
+
+@media (max-width: 767.98px) {
+  .leem-feature,
+  .leem-feature--invert {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .leem-feature-media { flex-basis: auto; width: 100%; }
+}
+
+/* --------------------------------------------------------------- Members -- */
+
+.leem-member-group-title {
+  color: var(--primary);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 3rem 0 0.5rem;
+}
+
+.leem-member-group-title:first-of-type { margin-top: 0; }
+
+.leem-member-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 1.5rem 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+a.leem-member-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  border-color: var(--primary);
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Fixed-size circular avatar. Several inherited photographs are only ~50 px
+   wide, so the display size is kept small on purpose: the smaller the box, the
+   less the missing detail shows. */
+.leem-member-avatar-wrap {
+  width: 128px;
+  height: 128px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--surface-alt);
+  box-shadow: 0 0 0 3px var(--accent);
+  flex-shrink: 0;
+}
+
+.leem-member-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.leem-member-avatar--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: 0.05em;
+}
+
+.leem-member-body { width: 100%; }
+
+.leem-member-name { margin: 0 0 0.2rem; font-size: 1.05rem; font-weight: 700; line-height: 1.3; }
+
+.leem-member-role { margin: 0; font-size: 0.9rem; color: var(--primary); font-weight: 600; }
+
+.leem-member-note { margin: 0.4rem 0 0; font-size: 0.85rem; color: var(--muted); line-height: 1.4; }
+
+/* Alumni, rendered as a plain column list rather than cards */
+.leem-alumni-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  columns: 2;
+  column-gap: 2.5rem;
+}
+
+.leem-alumni-list li {
+  break-inside: avoid;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.leem-alumni-list li span { color: var(--muted); font-size: 0.9rem; }
+
+@media (max-width: 575.98px) {
+  .leem-alumni-list { columns: 1; }
+}
+
+/* Member profile page */
+.leem-profile-sidebar {
+  position: sticky;
+  top: calc(var(--header-h) + 1.5rem);
+}
+
+.leem-profile-photo {
+  width: 100%;
+  max-width: 320px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+}
+
+.leem-profile-meta {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.leem-profile-meta li { padding: 0.45rem 0; border-top: 1px solid var(--line); }
+.leem-profile-meta li:first-child { border-top: 0; }
+
+.leem-profile-meta .leem-meta-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.leem-profile-meta a { color: var(--primary); text-decoration: none; word-break: break-word; }
+.leem-profile-meta a:hover { text-decoration: underline; }
+
+.leem-profile-role {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+/* ---------------------------------------------------------- Publications -- */
+
+.leem-pub-list { list-style: none; padding-left: 0; margin: 0; }
+
+.leem-pub {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.leem-pub:first-child { border-top: 0; }
+
+.leem-pub-title { margin: 0 0 0.35rem; font-size: 1.1rem; font-weight: 700; line-height: 1.4; }
+.leem-pub-title a { color: var(--text); text-decoration: none; }
+.leem-pub-title a:hover { color: var(--primary); text-decoration: underline; }
+
+.leem-pub-authors { margin: 0 0 0.25rem; font-size: 0.95rem; color: var(--text); }
+.leem-pub-authors .leem-self { font-weight: 700; }
+
+.leem-pub-source { margin: 0; font-size: 0.95rem; color: var(--muted); }
+.leem-pub-source .leem-journal { font-style: italic; }
+.leem-pub-source .leem-year { font-weight: 700; color: var(--text); }
+
+.leem-pub-links { margin-top: 0.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.leem-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.leem-chip:hover { background: var(--primary); color: #fff; text-decoration: none; }
+
+/* Per-person publication portals (Scholar / ResearcherID links) */
+.leem-portal-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.leem-portal-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.leem-portal-name { margin: 0 0 0.35rem; font-size: 1.1rem; font-weight: 700; }
+.leem-portal-service { margin: 0; font-size: 0.9rem; color: var(--primary); font-weight: 600; }
+
+/* ---------------------------------------------------------------- Topics -- */
+
+.leem-topics-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.leem-topics-list li {
+  position: relative;
+  padding: 0.9rem 1.1rem 0.9rem 2.6rem;
+  background: var(--surface);
+  border-left: 3px solid var(--primary);
+  font-weight: 600;
+}
+
+.leem-topics-list li::before {
+  content: "";
+  position: absolute;
+  left: 1.1rem;
+  top: 1.35rem;
+  width: 8px;
+  height: 8px;
+  transform: translateY(-50%);
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.leem-topics-list li a { text-decoration: none; }
+.leem-topics-list li a:hover { color: var(--primary); }
+
+/* --------------------------------------------------------------- Contact -- */
+
+.leem-contact-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100%;
+  height: 100%;
+  padding: 2.5rem 2rem;
+  background: var(--primary);
+  color: #fff;
+}
+
+.leem-contact-label {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.leem-contact-address {
+  margin: 0 0 1.75rem;
+  font-style: normal;
+  line-height: 1.55;
+}
+
+.leem-contact-panel a { color: #fff; }
+
+.leem-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  border: 0;
+}
+
+.leem-map-caption {
+  margin: 0;
+  padding: 1rem 1.5rem 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--muted);
+  background: var(--surface);
+}
+
+@media (max-width: 991.98px) {
+  .leem-map { min-height: 340px; }
+  .leem-contact-panel { min-height: auto; padding: 2rem 1.5rem; }
+}
+
+/* ---------------------------------------------------------------- Footer -- */
+
+.leem-footer { background: var(--primary); color: #fff; }
+
+.leem-footer a { color: rgba(255, 255, 255, 0.85); text-decoration: none; }
+.leem-footer a:hover { color: #fff; text-decoration: underline; }
+
+.leem-footer-title {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.leem-footer-nav { list-style: none; padding: 0; margin: 0; }
+.leem-footer-nav li { padding: 0.15rem 0; }
+
+.leem-footer-logo {
+  max-height: 70px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.leem-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.leem-org-logo {
+  max-width: 100%;
+  max-height: 90px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ------------------------------------------------------- Prose (content) -- */
+/* Typography for Markdown-rendered page bodies. */
+
+.leem-prose { font-size: 1.05rem; }
+
+.leem-prose > :first-child { margin-top: 0; }
+
+.leem-prose h2 {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.leem-prose h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.leem-prose h4 { margin: 1.5rem 0 0.5rem; font-size: 1.05rem; font-weight: 700; }
+
+.leem-prose p { margin-bottom: 1.1rem; }
+
+.leem-prose a { color: var(--primary); text-decoration: underline; text-underline-offset: 0.15em; }
+.leem-prose a:hover { color: var(--primary-light); }
+
+.leem-prose ul, .leem-prose ol { margin-bottom: 1.1rem; padding-left: 1.4rem; }
+.leem-prose li { margin-bottom: 0.4rem; }
+
+.leem-prose blockquote {
+  margin: 1.5rem 0;
+  padding: 0.5rem 0 0.5rem 1.25rem;
+  border-left: 3px solid var(--primary);
+  color: var(--muted);
+}
+
+.leem-prose img { border-radius: var(--radius); margin: 1.5rem 0; }
+
+.leem-prose figure { margin: 1.5rem 0; }
+.leem-prose figcaption { font-size: 0.875rem; color: var(--muted); font-style: italic; margin-top: 0.5rem; }
+
+.leem-prose table { width: 100%; margin-bottom: 1.5rem; border-collapse: collapse; }
+.leem-prose th, .leem-prose td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); text-align: left; }
+.leem-prose th { background: var(--surface); font-weight: 700; }
+
+.leem-prose pre {
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+
+.leem-prose code { font-size: 0.9em; }
+.leem-prose :not(pre) > code {
+  padding: 0.15em 0.4em;
+  background: var(--surface-alt);
+  border-radius: 4px;
+  color: var(--primary-dark);
+}
+
+/* Table of contents rendered next to long pages */
+.leem-toc {
+  position: sticky;
+  top: calc(var(--header-h) + 1.5rem);
+  padding: 1.25rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  font-size: 0.925rem;
+}
+
+.leem-toc-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.leem-toc ul { list-style: none; padding-left: 0.85rem; margin: 0; }
+.leem-toc > nav > ul { padding-left: 0; }
+.leem-toc li { margin: 0.3rem 0; }
+.leem-toc a { color: var(--text); text-decoration: none; }
+.leem-toc a:hover { color: var(--primary); text-decoration: underline; }
+
+/* --------------------------------------------------------- Accessibility -- */
+
+.leem-skip-link {
+  position: absolute;
+  left: -9999px;
+  z-index: 2000;
+  padding: 0.75rem 1.25rem;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.leem-skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* ------------------------------------------------------------ Responsive -- */
+
+@media (max-width: 991.98px) {
+  .leem-main-nav { padding-top: 0.5rem; }
+  .leem-nav-cta { margin-top: 0.75rem; align-self: flex-start; }
+  .leem-profile-sidebar, .leem-toc { position: static; }
+}
+
+@media (max-width: 767.98px) {
+  .leem-brand-mark { font-size: 1.6rem; }
+  .leem-brand-text { font-size: 0.7rem; max-width: 22ch; }
+  .leem-hero { min-height: 420px; padding: 3rem 0; }
+  .leem-intro-body { margin-top: 1.5rem; }
+}
+
+/* Page entrance: the whole page rolls down into view on every load */
+@keyframes leem-page-enter {
+  from { opacity: 0; transform: translateY(-48px); }
+  to   { opacity: 1; transform: none; }
+}
+
+main, .site-footer {
+  animation: leem-page-enter 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main, .site-footer, .leem-scroll-down { animation: none; }
+  html { scroll-behavior: auto; }
+}

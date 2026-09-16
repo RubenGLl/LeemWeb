@@ -1,0 +1,46 @@
+{{ define "main" }}
+<section class="leem-page-hero">
+  <div class="container-xl">
+    {{ with .Params.role }}<p class="leem-profile-role">{{ . }}</p>{{ end }}
+    <h1>{{ with .Params.honorific }}{{ . }} {{ end }}{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="leem-page-hero-lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section id="page-content" class="py-5">
+  <div class="container-xl">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="leem-profile-sidebar">
+          {{ with .Params.photo }}
+          {{ with resources.Get . }}
+          {{/* Inherited photographs vary from ~50 px to ~450 px wide; never upscale. */}}
+          {{ $w := 420 }}
+          {{ if lt .Width $w }}{{ $w = .Width }}{{ end }}
+          {{ $img := .Resize (printf "%dx" $w) }}
+          <img class="leem-profile-photo" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Title }}">
+          {{ end }}
+          {{ end }}
+
+          <ul class="leem-profile-meta">
+            {{ with .Params.group }}<li><span class="leem-meta-label">Group</span>{{ . }}</li>{{ end }}
+            {{ with .Params.note }}<li><span class="leem-meta-label">Status</span>{{ . }}</li>{{ end }}
+            {{ with .Params.email }}<li><span class="leem-meta-label">Email</span><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
+            {{ with .Params.phone }}<li><span class="leem-meta-label">Phone</span>{{ . }}</li>{{ end }}
+            {{ with .Params.orcid }}<li><span class="leem-meta-label">ORCID</span><a href="https://orcid.org/{{ . }}" rel="noopener">{{ . }}</a></li>{{ end }}
+            {{ with .Params.googleScholar }}<li><span class="leem-meta-label">Google Scholar</span><a href="{{ . }}" rel="noopener">Publication list</a></li>{{ end }}
+            {{ with .Params.researcherID }}<li><span class="leem-meta-label">ResearcherID</span><a href="{{ . }}" rel="noopener">Publication list</a></li>{{ end }}
+            {{ with .Params.personalWebsite }}<li><span class="leem-meta-label">Personal page</span><a href="{{ . }}" rel="noopener">Visit</a></li>{{ end }}
+          </ul>
+
+          <a class="leem-btn leem-btn-secondary mt-4 w-100" href="{{ "/members/" | relURL }}">← All members</a>
+        </div>
+      </div>
+
+      <div class="col-lg-8">
+        <div class="leem-prose">{{ .Content }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,70 @@
+{{ define "main" }}
+  {{ partial "page-hero.html" . }}
+
+  <section id="page-content" class="py-5">
+    <div class="container-xl">
+      {{ with .Content }}
+      <div class="row justify-content-center"><div class="col-lg-9"><div class="leem-prose mb-5">{{ . }}</div></div></div>
+      {{ end }}
+
+      {{/* Complete, always-current lists live on each author's own profile */}}
+      {{ $members := sort (where .Site.RegularPages "Section" "members") "Weight" }}
+      <h2 class="leem-section-title">Complete lists by author</h2>
+      <p class="leem-section-lead">Continuously updated bibliographic profiles maintained by each group member.</p>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
+        {{ range $members }}
+          {{ $m := . }}
+          {{ $url := "" }}
+          {{ $service := "" }}
+          {{ with $m.Params.googleScholar }}{{ $url = . }}{{ $service = "Google Scholar" }}{{ end }}
+          {{ if not $url }}{{ with $m.Params.researcherID }}{{ $url = . }}{{ $service = "ResearcherID" }}{{ end }}{{ end }}
+          {{ with $url }}
+          <div class="col">
+            <a class="leem-portal-card h-100" href="{{ . }}" rel="noopener">
+              <p class="leem-portal-name">{{ $m.Title }}</p>
+              <p class="leem-portal-service">{{ $service }} &rarr;</p>
+            </a>
+          </div>
+          {{ end }}
+        {{ end }}
+      </div>
+
+      {{/* Selected publications, newest first, from data/publications.yaml */}}
+      {{ $pubs := hugo.Data.publications }}
+      {{ with $pubs }}
+      <h2 class="leem-section-title mt-5">Selected publications</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          {{ $years := slice }}
+          {{ range $pubs }}{{ $years = $years | append .year }}{{ end }}
+          {{ range sort (uniq $years) "value" "desc" }}
+            {{ $year := . }}
+            <h3 class="leem-member-group-title">{{ $year }}</h3>
+            <hr class="leem-title-divider ms-0 mb-3">
+            <ul class="leem-pub-list mb-4">
+              {{ range where $pubs "year" $year }}
+              <li class="leem-pub">
+                {{ $link := "" }}{{ with .doi }}{{ $link = printf "https://doi.org/%s" . }}{{ end }}{{ with .url }}{{ $link = . }}{{ end }}
+                <h4 class="leem-pub-title">
+                  {{ if $link }}<a href="{{ $link }}" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}
+                </h4>
+                <p class="leem-pub-authors">{{ .authors | safeHTML }}</p>
+                <p class="leem-pub-source">
+                  <span class="leem-journal">{{ .journal }}</span>{{ with .volume }} <strong>{{ . }}</strong>{{ end }}{{ with .pages }}, {{ . }}{{ end }}
+                  (<span class="leem-year">{{ .year }}</span>)
+                </p>
+                {{ with .doi }}
+                <div class="leem-pub-links">
+                  <a class="leem-chip" href="https://doi.org/{{ . }}" rel="noopener">DOI: {{ . }}</a>
+                </div>
+                {{ end }}
+              </li>
+              {{ end }}
+            </ul>
+          {{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

@@ -1,0 +1,73 @@
+baseURL = "https://leem.icmab.es/"
+locale = "en-gb"
+title = "LEEM"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 12
+
+[params]
+  shortTitle       = "LEEM"
+  fullTitle        = "Laboratory of Electronic Structure of Materials"
+  spanishTitle     = "Laboratorio de Estructura Electrónica de Materiales"
+  description      = "The Laboratory of Electronic Structure of Materials (LEEM) at ICMAB-CSIC develops and applies first-principles methods to ferroelectrics, low-dimensional materials, nanowires and nanoscale heat transport."
+  author           = "LEEM — ICMAB-CSIC"
+  themeColor       = "#00417F"
+  ogImage          = "/images/icmab-building.webp"
+
+  institution      = "Institut de Ciència de Materials de Barcelona (ICMAB-CSIC)"
+  address          = "Campus de la UAB, 08193 Bellaterra, Barcelona, Spain"
+  phone            = "+34 935 801 853"
+  fax              = "+34 935 805 729"
+  email            = "info@icmab.es"
+
+  # Order in which member groups are rendered on /members/
+  memberGroups = ["Permanent staff", "Postdocs", "PhD students", "Visitors"]
+
+  # Call-to-action button in the navbar
+  [params.cta]
+    name = "Join us"
+    url  = "/jobs/"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true          # allow inline HTML in Markdown content
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel   = 3
+    ordered    = false
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+
+[[menu.main]]
+  name = "Research"
+  url = "/research/"
+  weight = 10
+
+[[menu.main]]
+  name = "Members"
+  url = "/members/"
+  weight = 20
+
+[[menu.main]]
+  name = "Publications"
+  url = "/publications/"
+  weight = 30
+
+[[menu.main]]
+  name = "Software"
+  url = "/software/"
+  weight = 40
+
+[[menu.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 50
+
+[outputs]
+  home    = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[taxonomies]
+  topic = "topics"

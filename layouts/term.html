@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="leem-page-hero">
+  <div class="container-xl">
+    <h1>{{ .Title }}</h1>
+    <p class="leem-page-hero-lead">Pages tagged &ldquo;{{ .Title }}&rdquo;.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container-xl">
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <ul class="leem-topics-list">
+          {{ range .Pages }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            {{ with .Params.summary }}<div class="fw-normal text-muted mt-1" style="font-size: .95rem;">{{ . }}</div>{{ end }}
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,35 @@
+---
+title: "Laboratory of Electronic Structure of Materials"
+date: 2026-09-16
+draft: false
+cover: "images/icmab-building.webp"
+lead: "We develop and apply first-principles methods to understand — and predict — the behaviour of materials, from ferroelectric oxides to nanowires and nanoscale heat flow."
+tiles:
+  - title: "Research"
+    text: "Method development and applications across materials physics and chemistry"
+    url: "/research/"
+    icon: "atom"
+  - title: "Members"
+    text: "The people behind the group, past and present"
+    url: "/members/"
+    icon: "people"
+  - title: "Software"
+    text: "SIESTA and the other codes we build and maintain"
+    url: "/software/"
+    icon: "code"
+---
+
+Welcome to the webpage of the **Laboratory of Electronic Structure of Materials**
+(*Laboratorio de Estructura Electrónica de Materiales*, or **LEEM**). We belong to the
+[Institut de Ciència de Materials de Barcelona (ICMAB)](https://icmab.es/), one of the centres
+of the Spanish National Research Council ([CSIC](https://www.csic.es/)).
+
+Our interests cover a wide range of topics, the common denominator being the use of electronic
+structure simulation tools. The expertise of the group spans semi-empirical methods — such as the
+extended Hückel and tight-binding schemes — through to first-principles approaches. In particular,
+we are one of the nodes participating in the continued development of the
+[SIESTA](https://siesta-project.org/) first-principles package.
+
+We maintain strong ties with the
+[Theory and Simulation Group](https://icn2.cat/en/theory-and-simulation-group) at ICN2, and many of
+our research projects are the result of collaborations between the two groups.

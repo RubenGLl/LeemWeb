@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{ partial "page-hero.html" . }}
+
+  <section id="page-content" class="py-5">
+    <div class="container-xl">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          {{ with .Content }}<div class="leem-prose mb-5">{{ . }}</div>{{ end }}
+
+          {{ with .Pages }}
+          <ul class="leem-topics-list">
+            {{ range . }}
+            <li>
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              {{ with .Params.summary }}<div class="fw-normal text-muted mt-1" style="font-size: .95rem;">{{ . }}</div>{{ end }}
+            </li>
+            {{ end }}
+          </ul>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

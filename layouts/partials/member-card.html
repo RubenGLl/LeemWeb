@@ -1,0 +1,26 @@
+{{/* Grid card for one group member. Argument: the member page.
+     Several of the inherited photographs are only ~50–150 px wide, so the
+     avatar is deliberately small and is never upscaled by Hugo. */}}
+<a class="leem-member-card" href="{{ .RelPermalink }}">
+  <div class="leem-member-avatar-wrap">
+    {{ $photo := "" }}
+    {{ with .Params.photo }}{{ $photo = resources.Get . }}{{ end }}
+    {{ if $photo }}
+      {{ $target := 320 }}
+      {{ if lt $photo.Width $target }}{{ $target = $photo.Width }}{{ end }}
+      {{ $img := $photo.Fill (printf "%dx%d Top" $target $target) }}
+      <img class="leem-member-avatar" src="{{ $img.RelPermalink }}"
+           width="{{ $img.Width }}" height="{{ $img.Height }}"
+           alt="{{ .Title }}" loading="lazy">
+    {{ else }}
+      <span class="leem-member-avatar leem-member-avatar--empty" aria-hidden="true">
+        {{ range (first 2 (split .Title " ")) }}{{ substr . 0 1 }}{{ end }}
+      </span>
+    {{ end }}
+  </div>
+  <div class="leem-member-body">
+    <h3 class="leem-member-name">{{ with .Params.honorific }}{{ . }} {{ end }}{{ .Title }}</h3>
+    {{ with .Params.role }}<p class="leem-member-role">{{ . }}</p>{{ end }}
+    {{ with .Params.note }}<p class="leem-member-note">{{ . }}</p>{{ end }}
+  </div>
+</a>
