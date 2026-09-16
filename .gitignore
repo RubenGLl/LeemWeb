@@ -11,6 +11,3 @@ __MACOSX/
 \#*\#
 .idea/
 .vscode/
-
-# Generated preview build (see preview.sh)
-/preview/
