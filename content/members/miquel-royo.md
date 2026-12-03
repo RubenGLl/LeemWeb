@@ -5,6 +5,7 @@ date: 2026-09-16
 draft: false
 group: "Permanent staff"
 role: "Tenured Scientist"
+orcid: "0000-0001-7601-3754"
 weight: 50
 photo: "images/members/miquel-royo.jpg"
 email: "mroyo@icmab.es"

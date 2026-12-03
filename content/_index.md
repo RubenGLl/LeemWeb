@@ -3,7 +3,7 @@ title: "Laboratory of Electronic Structure of Materials"
 date: 2026-09-16
 draft: false
 cover: "images/icmab-building.webp"
-lead: "We study materials through theory and simulation — new functionalities in oxides, flexoelectricity, thermal transport, and electronic and vibrational instabilities in low-dimensional systems — and develop the ab initio codes behind this work."
+lead: "We study the electronic, vibrational, magnetic and optical properties of materials through theory and simulation — from oxides and 2D materials to molecular conductors — and develop the methods and codes that make it possible."
 tiles:
   - title: "Research"
     text: "Method development and applications across materials physics and chemistry"

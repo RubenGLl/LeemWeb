@@ -4,6 +4,7 @@ date: 2026-09-25
 draft: false
 group: "PhD students"
 role: "PhD Student"
+orcid: "0009-0006-9864-004X"
 weight: 10
 photo: "images/members/ruben-garcia-llorente.jpg"
 email: "rgarcia3@icmab.es"

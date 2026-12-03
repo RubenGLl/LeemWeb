@@ -5,6 +5,7 @@ date: 2026-09-25
 draft: false
 group: "Postdocs"
 role: "Postdoctoral Researcher"
+orcid: "0000-0002-0732-1320"
 weight: 10
 photo: "images/members/guglielmo-marchese.jpg"
 email: "gmarchese@icmab.es"

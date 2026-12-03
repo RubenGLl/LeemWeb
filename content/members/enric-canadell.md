@@ -5,6 +5,7 @@ date: 2026-09-16
 draft: false
 group: "Permanent staff"
 role: "Professor Ad Honorem"
+orcid: "0000-0002-4663-5226"
 weight: 10
 photo: "images/members/enric-canadell.jpg"
 email: "canadell@icmab.es"

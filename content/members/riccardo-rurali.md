@@ -5,6 +5,7 @@ date: 2026-09-16
 draft: false
 group: "Permanent staff"
 role: "Research Scientist"
+orcid: "0000-0002-4086-4191"
 weight: 30
 photo: "images/members/riccardo-rurali.jpg"
 email: "rrurali@icmab.es"

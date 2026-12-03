@@ -5,6 +5,7 @@ date: 2026-09-16
 draft: false
 group: "Permanent staff"
 role: "ICREA Research Professor"
+orcid: "0000-0003-4175-3888"
 weight: 20
 photo: "images/members/massimiliano-stengel.jpg"
 email: "mstengel@icmab.es"

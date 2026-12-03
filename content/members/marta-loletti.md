@@ -4,6 +4,7 @@ date: 2026-09-25
 draft: false
 group: "PhD students"
 role: "PhD Student"
+orcid: "0009-0005-7716-805X"
 weight: 30
 photo: "images/members/marta-loletti.jpg"
 email: "mloletti@icmab.es"

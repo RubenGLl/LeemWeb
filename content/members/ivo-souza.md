@@ -5,6 +5,7 @@ date: 2026-09-25
 draft: false
 group: "Visitors"
 role: "Visiting Researcher"
+orcid: "0000-0001-9901-5058"
 weight: 10
 photo: "images/members/ivo-souza.jpg"
 note: "Ikerbasque Research Professor, Materials Physics Center (CFM), Donostia-San Sebastián"
