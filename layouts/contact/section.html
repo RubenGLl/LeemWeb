@@ -46,11 +46,20 @@
   </section>
 
   <section class="leem-map-section">
-    <iframe class="leem-map" loading="lazy" title="Map showing ICMAB-CSIC on the UAB campus"
-      src="https://www.openstreetmap.org/export/embed.html?bbox=2.0996%2C41.4946%2C2.1196%2C41.5066&amp;layer=mapnik&amp;marker=41.5006%2C2.1096"></iframe>
+    {{/* Static map (OpenStreetMap tiles, © OpenStreetMap contributors). The live OSM embed
+         needs WebGL and shows an error in browsers without it, so we link out instead. */}}
+    {{ $osm := "https://www.openstreetmap.org/?mlat=41.50192&mlon=2.11013#map=17/41.50192/2.11013" }}
+    {{ with resources.Get "images/contact-map.png" }}
+    {{ $img := .Resize "1400x webp q80" }}
+    <a href="{{ $osm }}" rel="noopener" aria-label="Open ICMAB-CSIC in OpenStreetMap">
+      <img class="leem-map" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}"
+           alt="Map of the UAB campus in Bellaterra with a pin on ICMAB-CSIC, Carrer dels Til·lers" loading="lazy">
+    </a>
+    {{ end }}
     <p class="leem-map-caption">
-      ICMAB-CSIC sits on the UAB campus in Bellaterra, about 25&nbsp;km from central Barcelona.
-      <a href="https://www.openstreetmap.org/?mlat=41.5006&amp;mlon=2.1096#map=16/41.5006/2.1096" rel="noopener">View a larger map</a>.
+      ICMAB-CSIC is on Carrer dels Til·lers, on the UAB campus in Bellaterra, about 25&nbsp;km from central Barcelona.
+      <a href="{{ $osm }}" rel="noopener">Open in OpenStreetMap</a>.
+      <br><small>Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a></small>
     </p>
   </section>
 {{ end }}
