@@ -60,7 +60,9 @@
         {{ with $p.Params.image }}
         {{ with resources.Get . }}
         <div class="leem-feature-media">
-          {{ $img := .Fill "600x420 Center" }}
+          {{/* Never upscale: some inherited figures are narrower than the 600 px target. */}}
+          {{ $w := 600 }}{{ if lt .Width $w }}{{ $w = .Width }}{{ end }}
+          {{ $img := .Fill (printf "%dx%d Center" $w (div (mul $w 7) 10)) }}
           <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $p.Params.imageAlt | default $p.Title }}" loading="lazy">
         </div>
         {{ end }}

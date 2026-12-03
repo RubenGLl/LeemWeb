@@ -1,5 +1,5 @@
 baseURL = "https://leem.icmab.es/"
-locale = "en-gb"
+languageCode = "en-gb"
 title = "LEEM"
 enableRobotsTXT = true
 

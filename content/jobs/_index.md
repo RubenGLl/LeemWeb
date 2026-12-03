@@ -2,7 +2,7 @@
 title: "Join us"
 date: 2026-09-16
 draft: false
-cover: "images/campus.jpg"
+cover: "images/uab-campus.webp"
 lead: "PhD and postdoctoral opportunities in the group."
 ---
 

@@ -15,6 +15,11 @@
         {{ else }}
         <div class="col-lg-9">
         {{ end }}
+          {{ with .Params.logo }}{{ with resources.Get . }}
+          {{ $logo := . }}{{ if gt .Width 440 }}{{ $logo = .Resize "440x" }}{{ end }}
+          <img class="leem-software-logo leem-software-logo--lead" src="{{ $logo.RelPermalink }}"
+               width="{{ $logo.Width }}" height="{{ $logo.Height }}" alt="{{ $.Title }} logo">
+          {{ end }}{{ end }}
           <div class="leem-prose">{{ .Content }}</div>
           {{ partial "page-nav.html" . }}
         </div>

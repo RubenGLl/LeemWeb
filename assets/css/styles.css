@@ -870,3 +870,24 @@ main, .site-footer {
   main, .site-footer, .leem-scroll-down { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Project logos on the software pages. The SIESTA mark ships with a transparent
+   background and the ABINIT one on solid white, so both sit on a white plate:
+   that keeps the upstream artwork untouched and renders the two consistently. */
+.leem-software-logo {
+  display: block;
+  width: auto;
+  max-width: min(200px, 100%);
+  height: auto;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-sizing: content-box;
+}
+
+.leem-software-logo--lead {
+  max-width: min(240px, 100%);
+  margin-bottom: 2rem;
+}

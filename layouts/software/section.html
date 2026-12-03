@@ -11,6 +11,11 @@
         {{ range .Pages.ByWeight }}
         <div class="col-md-6">
           <a class="leem-portal-card h-100" href="{{ .RelPermalink }}">
+            {{ with .Params.logo }}{{ with resources.Get . }}
+            {{ $logo := . }}{{ if gt .Width 440 }}{{ $logo = .Resize "440x" }}{{ end }}
+            <img class="leem-software-logo" src="{{ $logo.RelPermalink }}"
+                 width="{{ $logo.Width }}" height="{{ $logo.Height }}" alt="" loading="lazy">
+            {{ end }}{{ end }}
             <p class="leem-portal-name">{{ .Title }}</p>
             {{ with .Params.tagline }}<p class="leem-portal-service">{{ . }}</p>{{ end }}
             {{ with .Params.summary }}<p class="mb-0 mt-2">{{ . }}</p>{{ end }}

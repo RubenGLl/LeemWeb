@@ -2,12 +2,12 @@
 title: "Vladimir Dikan"
 date: 2026-09-16
 draft: false
-group: "PhD students"
+group: "Former members"
 role: "PhD Student"
 weight: 30
 photo: "images/members/vladimir-dikan.png"
 email: "vdikan@icmab.es"
-lastVerified: "2019-09-03"
+lastVerified: "2026-09-25"
 ---
 
 ## Research

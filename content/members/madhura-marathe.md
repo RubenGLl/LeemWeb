@@ -3,12 +3,12 @@ title: "Madhura Marathe"
 honorific: "Dr."
 date: 2026-09-16
 draft: false
-group: "Postdocs"
+group: "Former members"
 role: "Postdoctoral Researcher"
 weight: 20
 photo: "images/members/madhura-marathe.png"
 email: "mmarathe@icmab.es"
-lastVerified: "2019-09-03"
+lastVerified: "2026-09-25"
 ---
 
 ## Research interests

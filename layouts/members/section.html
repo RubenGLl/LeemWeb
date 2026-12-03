@@ -22,15 +22,15 @@
         {{ end }}
       {{ end }}
 
-      {{/* Alumni come from data/alumni.yaml — names only, no pages */}}
-      {{ with hugo.Data.alumni }}
+      {{/* Alumni come from data/alumni.yaml; an entry may carry a link to a member page */}}
+      {{ with site.Data.alumni }}
       <h2 class="leem-member-group-title" id="alumni">Former members</h2>
       <hr class="leem-title-divider ms-0 mb-4">
       {{ range . }}
       <h3 class="h6 text-uppercase text-muted mt-4 mb-2" style="letter-spacing:.08em;">{{ .group }}</h3>
       <ul class="leem-alumni-list">
         {{ range .people }}
-        <li>{{ .name }}{{ with .note }} <span>— {{ . }}</span>{{ end }}</li>
+        <li>{{ if .link }}<a href="{{ .link | relURL }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .note }} <span>— {{ . }}</span>{{ end }}</li>
         {{ end }}
       </ul>
       {{ end }}

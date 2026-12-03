@@ -12,7 +12,10 @@
         {{ with $p.Params.image }}
         {{ with resources.Get . }}
         <div class="leem-feature-media">
-          {{ $img := .Fill "600x420 Center" }}
+          {{/* The media slot is 300 px wide, so 600 px covers 2x displays — but several
+               inherited figures are smaller than that and must never be upscaled. */}}
+          {{ $w := 600 }}{{ if lt .Width $w }}{{ $w = .Width }}{{ end }}
+          {{ $img := .Fill (printf "%dx%d Center" $w (div (mul $w 7) 10)) }}
           <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}"
                alt="{{ $p.Params.imageAlt | default $p.Title }}" loading="lazy">
           {{ with $p.Params.imageCaption }}<p class="leem-feature-caption">{{ . | safeHTML }}</p>{{ end }}

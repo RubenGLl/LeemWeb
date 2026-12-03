@@ -10,6 +10,7 @@ and chemistry. The common thread is the use — and the development — of elect
 simulation tools.
 
 <figure>
-  <img src="/images/group-photo.png" alt="Members of the ICMAB electronic structure group" loading="lazy">
-  <figcaption>Members of the ICMAB electronic structure group, with a guest appearance by Dr. Jordi Faraudo.</figcaption>
+  <img src="/images/group-photo.jpg" width="1400" height="933"
+       alt="The LEEM group photographed on the lawn outside the ICMAB building" loading="lazy">
+  <figcaption>The LEEM group outside the ICMAB building, Campus de la UAB.</figcaption>
 </figure>

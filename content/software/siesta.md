@@ -4,9 +4,9 @@ date: 2026-09-16
 draft: false
 weight: 10
 toc: true
+logo: "images/logos/siesta.png"
 tagline: "Spanish Initiative for Electronic Simulations with Thousands of Atoms"
 summary: "A linear-scaling DFT method and its implementation, built on strictly localized numerical atomic orbitals. LEEM is one of its development nodes."
-cover: "images/research/honeycomb-lattice.jpeg"
 topics: ["SIESTA", "Method development", "Density functional theory"]
 ---
 

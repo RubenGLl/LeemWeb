@@ -1,6 +1,151 @@
 # Selected publications shown on /publications/.
 # Complete and current lists live on each author's Google Scholar / ResearcherID
 # profile, linked from the same page.
+# 2024+ entries were harvested from the authors' Scholar profiles and verified
+# against Crossref: journal articles only, no preprints or conference abstracts.
+- title: "The Coupling of Ferroelectric Polarization and Oxygen Vacancy Migration Enables Electrically Controlled Thermal Memories"
+  authors: "D. Barneo, <span class=\"leem-self\">M. Royo</span>, R. Ramos, J. Carrete, H. Romero‐Bernad, R. Jiménez, V. Leborán, C. Magén, N. Varela‐Domínguez, M. Algueró, <span class=\"leem-self\">R. Rurali</span>, J. A. Pardo, F. Rivadulla, E. Langenberg"
+  journal: "Advanced Materials"
+  volume: "38"
+  pages: "e19670"
+  year: 2026
+  doi: "10.1002/adma.202519670"
+
+- title: "Room-temperature electrical control of thermal conductivity in ZrO2"
+  authors: "A. Cappai, P. Benítez, C. López, C. Cazorla, <span class=\"leem-self\">R. Rurali</span>"
+  journal: "Materials Horizons"
+  volume: "13"
+  pages: "9164-9172"
+  year: 2026
+  doi: "10.1039/d6mh00729e"
+
+- title: "Rototranslational Sum Rules for Nuclear Dynamics via Traveling Pseudopotentials"
+  authors: "<span class=\"leem-self\">M. Stengel</span>, <span class=\"leem-self\">M. Royo</span>, E. Artacho"
+  journal: "Physical Review Letters"
+  volume: "136"
+  pages: "196401"
+  year: 2026
+  doi: "10.1103/sdwb-qxrp"
+
+- title: "Dynamical Response of Noncollinear Spin Systems at Constrained Magnetic Moments"
+  authors: "<span class=\"leem-self\">M. Royo</span>, <span class=\"leem-self\">M. Stengel</span>"
+  journal: "Physical Review X"
+  volume: "16"
+  pages: "011049"
+  year: 2026
+  doi: "10.1103/c68v-8tkb"
+
+- title: "Optical Control of the Thermal Conductivity in BaTiO3"
+  authors: "C. Cazorla, C. Escorihuela‐Sayalero, J. Carrete, J. Íñiguez‐González, <span class=\"leem-self\">R. Rurali</span>"
+  journal: "Advanced Functional Materials"
+  volume: "35"
+  pages: "e2425424"
+  year: 2025
+  doi: "10.1002/adfm.202425424"
+
+- title: "Chiral Metallic DM-EDT-TTF Radical Cation Salts: Anion Size-Dependent Structural and Electronic Transitions, Charge Ordering, and Chirality-Induced Spin Selectivity"
+  authors: "F. Pop, N. Mroweh, P. Auban-Senzier, G. L. J. A. Rikken, D. Hirobe, H. M. Yamamoto, A. Frąckowiak, I. Olejniczak, S. Pillet, E. E. Bendeif, P. Alemany, <span class=\"leem-self\">E. Canadell</span>, N. Avarvari"
+  journal: "Journal of the American Chemical Society"
+  volume: "147"
+  pages: "27749-27767"
+  year: 2025
+  doi: "10.1021/jacs.5c06549"
+
+- title: "Graph2Mat: universal graph to matrix conversion for electron density prediction"
+  authors: "P. Febrer, P. B. Jørgensen, M. Pruneda, <span class=\"leem-self\">A. García</span>, P. Ordejón, A. Bhowmik"
+  journal: "Machine Learning: Science and Technology"
+  volume: "6"
+  pages: "025013"
+  year: 2025
+  doi: "10.1088/2632-2153/adc871"
+
+- title: "Charge density wave instability below the semimetal-to-semiconductor transition in Mo8O23"
+  authors: "J. P. Pouget, B. Guster, <span class=\"leem-self\">E. Canadell</span>"
+  journal: "Physical Review B"
+  volume: "112"
+  pages: "045111"
+  year: 2025
+  doi: "10.1103/tl9y-gsr6"
+
+- title: "Abinit 2025: New capabilities for the predictive modeling of solids and nanomaterials"
+  authors: "M. J. Verstraete, J. Abreu, G. E. Allemand <em>et al.</em> (75 authors, including <span class=\"leem-self\">M. Royo</span> and <span class=\"leem-self\">M. Stengel</span>)"
+  journal: "The Journal of Chemical Physics"
+  volume: "163"
+  pages: "164126"
+  year: 2025
+  doi: "10.1063/5.0288278"
+
+- title: "A one-way street for phonon transport: past, present and future of solid-state thermal rectification"
+  authors: "<span class=\"leem-self\">R. Rurali</span>"
+  journal: "Nano Express"
+  volume: "5"
+  pages: "011001"
+  year: 2024
+  doi: "10.1088/2632-959x/ad2a17"
+
+- title: "Using oxides to compute with heat"
+  authors: "G. F. Nataf, S. Volz, J. Ordonez-Miranda, J. Íñiguez-González, <span class=\"leem-self\">R. Rurali</span>, B. Dkhil"
+  journal: "Nature Reviews Materials"
+  volume: "9"
+  pages: "530-531"
+  year: 2024
+  doi: "10.1038/s41578-024-00690-1"
+
+- title: "Ensemble density functional perturbation theory: Spatial dispersion in metals"
+  authors: "A. Zabalo, <span class=\"leem-self\">M. Stengel</span>"
+  journal: "Physical Review B"
+  volume: "109"
+  pages: "245116"
+  year: 2024
+  doi: "10.1103/physrevb.109.245116"
+
+- title: "Charge density waves and electron-hole instabilities of the hidden-nesting materials P4W12O44, γ- and η-Mo4O11"
+  authors: "B. Guster, M. Pruneda, P. Ordejón, <span class=\"leem-self\">E. Canadell</span>, J. P. Pouget"
+  journal: "Physical Review B"
+  volume: "110"
+  pages: "094103"
+  year: 2024
+  doi: "10.1103/physrevb.110.094103"
+
+- title: "Macroscopic Polarization from Nonlinear Gradient Couplings"
+  authors: "<span class=\"leem-self\">M. Stengel</span>"
+  journal: "Physical Review Letters"
+  volume: "132"
+  pages: "146801"
+  year: 2024
+  doi: "10.1103/physrevlett.132.146801"
+
+- title: "Giant Photocaloric Effects across a Vast Temperature Range in Ferroelectric Perovskites"
+  authors: "<span class=\"leem-self\">R. Rurali</span>, C. Escorihuela-Sayalero, J. L. Tamarit, J. Íñiguez-González, C. Cazorla"
+  journal: "Physical Review Letters"
+  volume: "133"
+  pages: "116401"
+  year: 2024
+  doi: "10.1103/physrevlett.133.116401"
+
+- title: "Adiabatic Dynamics of Coupled Spins and Phonons in Magnetic Insulators"
+  authors: "S. Ren, J. Bonini, <span class=\"leem-self\">M. Stengel</span>, C. E. Dreyer, D. Vanderbilt"
+  journal: "Physical Review X"
+  volume: "14"
+  pages: "011041"
+  year: 2024
+  doi: "10.1103/physrevx.14.011041"
+
+- title: "Structural approach to charge density waves in low-dimensional systems: electronic instability and chemical bonding"
+  authors: "J. P. Pouget, <span class=\"leem-self\">E. Canadell</span>"
+  journal: "Reports on Progress in Physics"
+  volume: "87"
+  pages: "026501"
+  year: 2024
+  doi: "10.1088/1361-6633/ad124f"
+
+- title: "Phonon transport manipulation in TiSe2 via reversible charge density wave melting"
+  authors: "M. Raya-Moreno, C. Cazorla, <span class=\"leem-self\">E. Canadell</span>, <span class=\"leem-self\">R. Rurali</span>"
+  journal: "npj 2D Materials and Applications"
+  volume: "8"
+  pages: "64"
+  year: 2024
+  doi: "10.1038/s41699-024-00501-9"
 - title: "Mechanical softness of ferroelectric 180° domain walls"
   authors: "C. Stefani, L. Ponet, K. Shapovalov, P. Chen, E. Langenberg, D. G. Schlom, S. Artyukhin, <span class=\"leem-self\">M. Stengel</span>, N. Domingo, G. Catalan"
   journal: "Physical Review X"

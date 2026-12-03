@@ -30,7 +30,7 @@
       </div>
 
       {{/* Selected publications, newest first, from data/publications.yaml */}}
-      {{ $pubs := hugo.Data.publications }}
+      {{ $pubs := site.Data.publications }}
       {{ with $pubs }}
       <h2 class="leem-section-title mt-5">Selected publications</h2>
       <div class="row justify-content-center">

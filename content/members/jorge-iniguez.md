@@ -3,12 +3,12 @@ title: "Jorge Íñiguez"
 honorific: "Dr."
 date: 2026-09-16
 draft: false
-group: "Permanent staff"
+group: "Former members"
 role: "Research Scientist"
-weight: 50
-note: "On leave at the Luxembourg Institute of Science and Technology"
+weight: 60
+note: "Now at the Luxembourg Institute of Science and Technology"
 photo: "images/members/jorge-iniguez.jpg"
-lastVerified: "2019-09-03"
+lastVerified: "2026-09-25"
 topics: ["Ferroelectrics", "Perovskite oxides", "Magnetoelectrics"]
 ---
 

@@ -5,12 +5,13 @@ date: 2026-09-16
 draft: false
 group: "Permanent staff"
 role: "Research Scientist"
-weight: 20
-photo: "images/members/alberto-garcia.png"
+weight: 40
+photo: "images/members/alberto-garcia.jpg"
 email: "albertog@icmab.es"
 orcid: "0000-0001-5138-9579"
 googleScholar: "https://scholar.google.es/citations?hl=en&user=3ZNWcYwAAAAJ&view_op=list_works&sortby=pubdate"
-lastVerified: "2019-09-03"
+personalWebsite: "https://www.icmab.es/garcia-arribas-alberto-permanent-researchers"
+lastVerified: "2026-09-25"
 topics: ["Method development", "SIESTA", "Density functional theory"]
 ---
 
@@ -43,17 +44,28 @@ performing *computer experiments* that:
   in semiconductors;
 - generate data to parametrize simpler models for broader applications.
 
-## Education
+## Education and appointments
 
-- Ph.D., UC Berkeley (1992)
-- Postdoctoral position, Xerox Palo Alto Research Center
-- Postdoctoral position, Rutgers University
+- Degree in Physics, Universidad del País Vasco, Bilbao (1986)
+- Ph.D. in Physics, University of California, Berkeley (1992)
+- Postdoctoral fellow, Xerox Palo Alto Research Center (1992–1994)
+- Postdoctoral fellow, Department of Physics and Astronomy, Rutgers University (1994–1995)
+- Assistant Professor, Universidad del País Vasco, Bilbao (1995–1998)
+- Professor, Universidad del País Vasco, Bilbao (1998–2006)
+- Staff researcher, ICMAB-CSIC (since 2006)
 
 ## Software development
 
 A significant part of this work goes into the development of computational methods, particularly as
 a core developer of the [SIESTA](/software/siesta/) project — a massively parallel electronic
 structure code for materials simulation.
+
+## Recent publications
+
+1. P. Febrer, P. B. Jørgensen, M. Pruneda, A. García, P. Ordejón, A. Bhowmik. "Graph2Mat: universal
+   graph to matrix conversion for electron density prediction." *Machine Learning: Science and
+   Technology* **6**, 025013 (2025).
+   [DOI:10.1088/2632-2153/adc871](https://doi.org/10.1088/2632-2153/adc871)
 
 ## Selected publications
 

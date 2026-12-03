@@ -3,12 +3,12 @@ title: "Konstantin Shapovalov"
 honorific: "Dr."
 date: 2026-09-16
 draft: false
-group: "Postdocs"
+group: "Former members"
 role: "Postdoctoral Researcher"
 weight: 40
 photo: "images/members/konstantin-shapovalov.png"
 email: "konstantin.shapovalov@u-bordeaux.fr"
-lastVerified: "2019-09-03"
+lastVerified: "2026-09-25"
 ---
 
 ## Research interests

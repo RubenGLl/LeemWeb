@@ -2,7 +2,7 @@
 title: "Research"
 date: 2026-09-16
 draft: false
-cover: "images/research/karibibite-lone-pairs.png"
+cover: "images/icmab-rotonda.webp"
 lead: "Efficient methods for quantum-mechanical simulation — and their application across materials physics and chemistry."
 ---
 

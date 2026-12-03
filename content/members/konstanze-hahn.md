@@ -3,12 +3,12 @@ title: "Konstanze Hahn"
 honorific: "Dr."
 date: 2026-09-16
 draft: false
-group: "Postdocs"
+group: "Former members"
 role: "Postdoctoral Researcher"
 weight: 30
 photo: "images/members/konstanze-hahn.jpg"
 email: "khahn@icmab.es"
-lastVerified: "2019-09-03"
+lastVerified: "2026-09-25"
 ---
 
 ## Research interests

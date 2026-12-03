@@ -2,12 +2,12 @@
 title: "Juan Antonio Seijas"
 date: 2026-09-16
 draft: false
-group: "PhD students"
+group: "Former members"
 role: "PhD Student"
 weight: 20
 photo: "images/members/juan-antonio-seijas.png"
 email: "juaseibel@gmail.com"
-lastVerified: "2019-09-03"
+lastVerified: "2026-09-25"
 ---
 
 ## Research
