@@ -6,6 +6,7 @@ draft: false
 group: "Visitors"
 role: "Visiting Researcher"
 weight: 10
+photo: "images/members/ivo-souza.jpg"
 note: "Ikerbasque Research Professor, Materials Physics Center (CFM), Donostia-San Sebastián"
 personalWebsite: "https://www.ikerbasque.net/en/ivo-souza"
 lastVerified: "2026-09-25"
