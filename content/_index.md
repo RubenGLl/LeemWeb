@@ -3,7 +3,7 @@ title: "Laboratory of Electronic Structure of Materials"
 date: 2026-09-16
 draft: false
 cover: "images/icmab-building.webp"
-lead: "We develop and apply first-principles methods to understand — and predict — the behaviour of materials, from ferroelectric oxides to nanowires and nanoscale heat flow."
+lead: "We study materials through theory and simulation — new functionalities in oxides, flexoelectricity, thermal transport, and electronic and vibrational instabilities in low-dimensional systems — and develop the ab initio codes behind this work."
 tiles:
   - title: "Research"
     text: "Method development and applications across materials physics and chemistry"
