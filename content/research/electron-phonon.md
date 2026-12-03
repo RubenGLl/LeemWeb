@@ -5,8 +5,8 @@ draft: false
 weight: 30
 featured: false
 category: "Applications"
-summary: "First-principles electron–phonon interactions, with an exact treatment of long-range electrostatics, for carrier mobilities, vibrational spectra of metals and superconductivity."
-topics: ["Electron–phonon coupling", "Charge transport", "Metals", "Superconductivity"]
+summary: "First-principles electron–phonon interactions, with an exact treatment of long-range electrostatics, for carrier mobilities and for the lattice response of metals and doped semiconductors."
+topics: ["Electron–phonon coupling", "Charge transport", "Metals"]
 ---
 
 The interaction between electrons and lattice vibrations limits carrier mobilities, shapes the
@@ -19,9 +19,9 @@ electrostatic contributions exactly, which is needed for predictive drift and Ha
 both bulk and 2D semiconductors.
 
 In metals, the textbook picture of fully screened ions breaks down at finite frequency. We have
-shown how nonadiabatic Born effective charges arise in metals, how they relate to the Drude weight,
-and how they show up in the vibrational spectra of superconducting and bad metals. The group also
-contributes to EPIq, an open-source code for electron–phonon properties.
+shown how nonadiabatic Born effective charges arise in metals and how they relate to the Drude
+weight, and how static Born charges in metals and doped semiconductors connect to their quantum
+capacitance.
 
 ## Selected publications
 
@@ -29,9 +29,7 @@ contributes to EPIq, an open-source code for electron–phonon properties.
    [DOI:10.1103/physrevlett.130.166301](https://doi.org/10.1103/physrevlett.130.166301)
 2. S. Poncé, M. Royo, M. Stengel, N. Marzari, M. Gibertini. "Long-range electrostatic contribution to electron-phonon couplings and mobilities of two-dimensional and bulk materials." *Physical Review B* **107**, 155424 (2023).
    [DOI:10.1103/physrevb.107.155424](https://doi.org/10.1103/physrevb.107.155424)
-3. G. Marchese, F. Macheda, L. Binci, M. Calandra, P. Barone, F. Mauri. "Born effective charges and vibrational spectra in superconducting and bad conducting metals." *Nature Physics* **20**, 88-94 (2024).
-   [DOI:10.1038/s41567-023-02203-3](https://doi.org/10.1038/s41567-023-02203-3)
-4. C. E. Dreyer, S. Coh, M. Stengel. "Nonadiabatic Born Effective Charges in Metals and the Drude Weight." *Physical Review Letters* **128**, 095901 (2022).
+3. C. E. Dreyer, S. Coh, M. Stengel. "Nonadiabatic Born Effective Charges in Metals and the Drude Weight." *Physical Review Letters* **128**, 095901 (2022).
    [DOI:10.1103/physrevlett.128.095901](https://doi.org/10.1103/physrevlett.128.095901)
-5. G. Marini, G. Marchese, G. Profeta, et al. "EPIq: An open-source software for the calculation of electron-phonon interaction related properties." *Computer Physics Communications* **295**, 108950 (2024).
-   [DOI:10.1016/j.cpc.2023.108950](https://doi.org/10.1016/j.cpc.2023.108950)
+4. A. Zabalo, C. E. Dreyer, M. Stengel. "Static Born charges and quantum capacitance in metals and doped semiconductors." *Physical Review B* **111**, 094307 (2025).
+   [DOI:10.1103/physrevb.111.094307](https://doi.org/10.1103/physrevb.111.094307)
