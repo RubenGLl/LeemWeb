@@ -7,8 +7,8 @@
       <h1 class="leem-hero-title">{{ .Site.Params.fullTitle }}</h1>
       <p class="leem-hero-subtitle">{{ .Params.lead | default .Site.Params.description }}</p>
       <div class="leem-hero-actions d-flex flex-wrap justify-content-center gap-3">
-        <a class="leem-btn leem-btn-light" href="{{ "/research/" | relURL }}">Our research</a>
-        <a class="leem-btn leem-btn-outline-light" href="{{ "/members/" | relURL }}">Meet the group</a>
+        <a class="leem-btn leem-btn-light" href="{{ "research/" | relURL }}">Our research</a>
+        <a class="leem-btn leem-btn-outline-light" href="{{ "members/" | relURL }}">Meet the group</a>
       </div>
     </div>
     <a class="leem-scroll-down" href="#page-content" aria-label="Scroll down">
@@ -35,7 +35,7 @@
       <div class="row g-0">
         {{ range .Params.tiles }}
         <div class="col-md-4">
-          <a class="leem-tile" href="{{ .url | relURL }}">
+          <a class="leem-tile" href="{{ strings.TrimPrefix "/" .url | relURL }}">
             <span class="leem-tile-icon" aria-hidden="true">{{ partial "icon.html" .icon }}</span>
             <h2 class="leem-tile-title">{{ .title }}</h2>
             <p class="leem-tile-text">{{ .text }}</p>
@@ -77,7 +77,7 @@
       {{ end }}
 
       <div class="text-center mt-4">
-        <a class="leem-btn leem-btn-primary" href="{{ "/research/" | relURL }}">All research lines</a>
+        <a class="leem-btn leem-btn-primary" href="{{ "research/" | relURL }}">All research lines</a>
       </div>
     </div>
   </section>
@@ -95,7 +95,7 @@
         {{ end }}
       </div>
       <div class="text-center mt-5">
-        <a class="leem-btn leem-btn-secondary" href="{{ "/members/" | relURL }}">Everyone in the group</a>
+        <a class="leem-btn leem-btn-secondary" href="{{ "members/" | relURL }}">Everyone in the group</a>
       </div>
     </div>
   </section>

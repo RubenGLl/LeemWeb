@@ -24,7 +24,7 @@
         </ul>
 
         {{ with .Site.Params.cta }}
-        <a class="leem-btn leem-btn-primary leem-nav-cta ms-lg-3" href="{{ .url | relURL }}">{{ .name }}</a>
+        <a class="leem-btn leem-btn-primary leem-nav-cta ms-lg-3" href="{{ strings.TrimPrefix "/" .url | relURL }}">{{ .name }}</a>
         {{ end }}
       </div>
     </div>

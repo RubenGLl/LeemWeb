@@ -722,6 +722,8 @@ a.leem-member-card:hover {
   max-width: 100%;
   object-fit: contain;
 }
+/* Official ICMAB + Severo Ochoa + CSIC lock-up is stacked (about 2:1), so it needs more height */
+.leem-footer-logo--stacked { max-height: 120px; }
 
 .leem-footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.2);

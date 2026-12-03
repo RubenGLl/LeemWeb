@@ -30,7 +30,7 @@
       <h3 class="h6 text-uppercase text-muted mt-4 mb-2" style="letter-spacing:.08em;">{{ .group }}</h3>
       <ul class="leem-alumni-list">
         {{ range .people }}
-        <li>{{ if .link }}<a href="{{ .link | relURL }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .note }} <span>— {{ . }}</span>{{ end }}</li>
+        <li>{{ if .link }}<a href="{{ strings.TrimPrefix "/" .link | relURL }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .note }} <span>— {{ . }}</span>{{ end }}</li>
         {{ end }}
       </ul>
       {{ end }}
