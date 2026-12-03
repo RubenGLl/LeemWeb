@@ -9,8 +9,6 @@ Our group brings together researchers with backgrounds in computational material
 and chemistry. The common thread is the use — and the development — of electronic structure
 simulation tools.
 
-<figure>
-  <img src="/images/group-photo.jpg" width="1400" height="933"
-       alt="The LEEM group photographed on the lawn outside the ICMAB building" loading="lazy">
-  <figcaption>The LEEM group outside the ICMAB building, Campus de la UAB.</figcaption>
-</figure>
+{{< figure src="images/group-photo.jpg" width="1400" height="933" loading="lazy"
+    alt="The LEEM group photographed on the lawn outside the ICMAB building"
+    caption="The LEEM group outside the ICMAB building, Campus de la UAB." >}}
