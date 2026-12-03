@@ -21,8 +21,9 @@ tiles:
 
 Welcome to the webpage of the **Laboratory of Electronic Structure of Materials**
 (*Laboratorio de Estructura Electrónica de Materiales*, or **LEEM**). We belong to the
-[Institut de Ciència de Materials de Barcelona (ICMAB)](https://icmab.es/), one of the centres
-of the Spanish National Research Council ([CSIC](https://www.csic.es/)).
+[Institute of Materials Science of Barcelona (ICMAB-CSIC)](https://icmab.es/), a centre of the
+Spanish National Research Council ([CSIC](https://www.csic.es/)) accredited as a
+[Severo Ochoa Centre of Excellence](https://icmab.es/about/severo-ochoa) since 2016.
 
 Our interests cover a wide range of topics, the common denominator being the use of electronic
 structure simulation tools. The expertise of the group spans semi-empirical methods — such as the

@@ -12,10 +12,10 @@ enableRobotsTXT = true
   spanishTitle     = "Laboratorio de Estructura Electrónica de Materiales"
   description      = "The Laboratory of Electronic Structure of Materials (LEEM) at ICMAB-CSIC develops and applies first-principles methods to ferroelectrics, low-dimensional materials, nanowires and nanoscale heat transport."
   author           = "LEEM — ICMAB-CSIC"
-  themeColor       = "#00417F"
+  themeColor       = "#383660"
   ogImage          = "/images/icmab-building.webp"
 
-  institution      = "Institut de Ciència de Materials de Barcelona (ICMAB-CSIC)"
+  institution      = "Institute of Materials Science of Barcelona (ICMAB-CSIC)"
   address          = "Campus de la UAB, 08193 Bellaterra, Barcelona, Spain"
   phone            = "+34 935 801 853"
   fax              = "+34 935 805 729"
