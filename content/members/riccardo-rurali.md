@@ -13,7 +13,6 @@ googleScholar: "https://scholar.google.es/citations?hl=en&user=zVJZxnsAAAAJ&view
 personalWebsite: "https://icmab.es/rurali-riccardo-management"
 lastVerified: "2026-09-25"
 topics: ["Nanowires", "Phononics", "Thermal transport"]
-note: "Deputy Director of ICMAB since October 2015"
 ---
 
 ## Biography
@@ -32,7 +31,6 @@ Autònoma de Barcelona, hired to start an activity in *ab initio* modelling of s
 nanowires as candidate materials for emerging nanoelectronic devices. He then obtained a staff
 scientist position at ICMAB-CSIC, where he joined the Theory and Simulation department and started
 his own research line on semiconducting nanowires and other reduced-dimensionality nanostructures.
-He has been Deputy Director of the institute since October 2015.
 
 ## Research interests
 
